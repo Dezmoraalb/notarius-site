@@ -1,0 +1,603 @@
+<!doctype html>
+<!--
+  ============================================================
+  ДАНІ КЛІЄНТА (PLACEHOLDERS) — знайти і замінити по всьому файлу
+  ============================================================
+  Ім'я ............ Олена Коваленко
+  Статус .......... приватний нотаріус Київського міського нотаріального округу
+  Телефон 1 ....... +38 (067) 000-00-00   → tel:+380670000000
+  Телефон 2 ....... +38 (044) 000-00-00   → tel:+380440000000
+  Адреса .......... м. Київ, вул. Хрещатик, 1, офіс 1 (метро «Хрещатик»)
+  Графік .......... Пн–Пт 9:00–19:00, Сб 10:00–15:00, Нд — за домовленістю
+  Telegram ........ https://t.me/example
+  Viber ........... viber://chat?number=%2B380670000000
+  Email ........... notary@example.com
+  Досвід .......... 15+ років практики
+  Свідоцтво ....... № 0000
+  Кількість дій ... 5 000+ нотаріальних дій (ПІДПИС ПІД ФОТО — уточнити в клієнта!)
+  Домен ........... https://example.com/
+  Фото ............ img/notary.jpg (див. секцію #about)
+  Не забудьте оновити JSON-LD нижче (телефон, адреса, geo, url).
+  ============================================================
+-->
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Нотаріус Київ — приватний нотаріус Олена Коваленко | центр, Хрещатик</title>
+  <meta name="description" content="Приватний нотаріус у центрі Києва біля метро «Хрещатик». Довіреності, нерухомість, спадщина, договори, виїзд додому. Працюю в суботу. Запис без черг.">
+  <link rel="canonical" href="https://example.com/">
+  <meta name="robots" content="noindex, nofollow"><!-- PREVIEW: change back to "index, follow" for production -->
+  <meta name="theme-color" content="#F6EFE6">
+  <meta name="format-detection" content="telephone=yes">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Нотаріус Олена Коваленко">
+  <meta property="og:title" content="Нотаріус Київ — приватний нотаріус Олена Коваленко">
+  <meta property="og:description" content="Довіреності, нерухомість, спадщина, шлюбні договори, виїзд додому. Центр Києва, метро «Хрещатик». Запис на зручний час.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Нотаріус Київ — Олена Коваленко">
+  <meta name="twitter:description" content="Приватний нотаріус у центрі Києва. Швидко, конфіденційно, без черг.">
+  <meta name="twitter:image" content="https://example.com/img/og.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 60V30a24 24 0 0 1 48 0v30z' fill='%236B2D3C'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='24' fill='%23F6EFE6' text-anchor='middle'%3EОК%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Prata&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Notary",
+    "@id": "https://example.com/#notary",
+    "name": "Приватний нотаріус Олена Коваленко",
+    "description": "Приватний нотаріус Київського міського нотаріального округу. Довіреності, договори купівлі-продажу та дарування, спадщина, заповіти, шлюбні договори, засвідчення копій і підписів, виїзд нотаріуса.",
+    "url": "https://example.com/",
+    "image": "https://example.com/img/notary.jpg",
+    "logo": "https://example.com/img/logo.png",
+    "telephone": "+380670000000",
+    "email": "notary@example.com",
+    "priceRange": "₴₴",
+    "currenciesAccepted": "UAH",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "вул. Хрещатик, 1, офіс 1",
+      "addressLocality": "Київ",
+      "postalCode": "01001",
+      "addressCountry": "UA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 50.4501, "longitude": 30.5241 },
+    "areaServed": { "@type": "City", "name": "Київ" },
+    "hasMap": "https://www.google.com/maps?q=%D0%A5%D1%80%D0%B5%D1%89%D0%B0%D1%82%D0%B8%D0%BA+1+%D0%9A%D0%B8%D1%97%D0%B2",
+    "knowsLanguage": ["uk", "en"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "15:00" }
+    ],
+    "sameAs": ["https://t.me/example"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Скільки коштує довіреність у нотаріуса?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Вартість залежить від виду довіреності: на авто, на нерухомість, на представництво в установах, разова чи загальна. Точну суму я назву по телефону — достатньо коротко описати, для чого вона потрібна." } },
+      { "@type": "Question", "name": "Чи можна викликати нотаріуса додому або в лікарню?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Так. Я виїжджаю додому, у лікарню чи в офіс у межах Києва. Час виїзду погоджуємо заздалегідь телефоном, вартість залежить від нотаріальної дії та адреси." } },
+      { "@type": "Question", "name": "Які документи потрібні для оформлення спадщини?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Зазвичай це паспорт та ІПН спадкоємця, свідоцтво про смерть, документи, що підтверджують родинні зв’язки, і документи на майно. Заяву про прийняття спадщини подають протягом шести місяців від дня відкриття спадщини." } },
+      { "@type": "Question", "name": "Чи працюєте ви в суботу?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Так, у суботу я приймаю з 10:00 до 15:00. У неділю — за попередньою домовленістю." } },
+      { "@type": "Question", "name": "Чи потрібен попередній запис?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Бажано. Запис означає, що ви не чекатимете в черзі, а документи будуть перевірені ще до візиту. Якщо справа термінова — телефонуйте, часто вдається прийняти того ж дня." } },
+      { "@type": "Question", "name": "Скільки часу триває оформлення?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Довіреність або засвідчення копії — 15–30 хвилин. Договір купівлі-продажу нерухомості — близько години, якщо документи підготовлені заздалегідь." } },
+      { "@type": "Question", "name": "Як оформити згоду на виїзд дитини за кордон?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Потрібні паспорт та ІПН того з батьків, хто дає згоду, свідоцтво про народження дитини, а також країна і дати поїздки. Оформлення займає близько 15–20 хвилин." } },
+      { "@type": "Question", "name": "Де знаходиться нотаріус?",
+        "acceptedAnswer": { "@type": "Answer", "text": "У центрі Києва: вул. Хрещатик, 1, офіс 1 — кілька хвилин пішки від станції метро «Хрещатик»." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- SVG-спрайт іконок -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 3.5h3l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3.2 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+      <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21 4 3.4 10.9c-.9.4-.9 1.6.1 1.9l4.3 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.4 3.2c.6.4 1.4.1 1.6-.6L22.4 5.2c.2-.8-.6-1.5-1.4-1.2zM8 14l9.5-6.4"/></symbol>
+      <symbol id="i-viber" viewBox="0 0 24 24"><path d="M12 2.8c5.5 0 8.6 2.3 8.6 7.6 0 5.4-3.1 7.6-8.6 7.6h-1.3L7 21v-3.6C4.4 16.4 3.4 14 3.4 10.4c0-5.3 3.1-7.6 8.6-7.6z"/><path d="M9.3 7.3c.4 0 .7.1.9.5l.6 1.2c.2.4.1.8-.2 1.1l-.4.4a5.6 5.6 0 0 0 2.8 2.8l.4-.4c.3-.3.7-.4 1.1-.2l1.2.6c.4.2.5.5.5.9-.1 1-.9 1.6-1.9 1.5a7.2 7.2 0 0 1-6.5-6.5c-.1-1 .5-1.8 1.5-1.9z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2"/><path d="M8.2 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6"/><path d="M18 3.5s-3 2.7-3 4.8a3 3 0 0 0 6 0c0-2.1-3-4.8-3-4.8z"/></symbol>
+      <symbol id="i-nav" viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.6l7 2.9 2.9 7z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Перейти до змісту</a>
+
+  <header class="header" id="top">
+    <div class="wrap header__inner">
+      <a class="brand" href="#top" aria-label="Нотаріус Олена Коваленко — на початок сторінки">
+        <span class="brand__mark" aria-hidden="true">ОК</span>
+        <span class="brand__text">
+          <span class="brand__name">Олена Коваленко</span>
+          <span class="brand__role">приватний нотаріус · Київ</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Основна навігація">
+        <ul>
+          <li><a href="#services">Послуги</a></li>
+          <li class="nav__x"><a href="#about">Про мене</a></li>
+          <li><a href="#price">Вартість</a></li>
+          <li class="nav__x"><a href="#faq">Питання</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header__cta">
+        <a class="header__phone" href="tel:+380670000000">+38 (067) 000-00-00</a>
+        <a class="btn btn--wine btn--sm" href="tel:+380670000000" aria-label="Зателефонувати нотаріусу">
+          <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span class="btn__label" aria-hidden="true">Зателефонувати</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <!-- Текст за замовчуванням завжди правдивий; script.js лише вмикає зелену крапку, коли офіс відкритий зараз -->
+          <p class="eyebrow" data-open-flag><span class="dot" aria-hidden="true"></span><span>Приймаю 6&nbsp;днів на&nbsp;тиждень<span class="eyebrow__metro"> · метро «Хрещатик»</span></span></p>
+          <h1 id="hero-title" class="hero__title">Приватний нотаріус <em>у&nbsp;центрі Києва</em></h1>
+          <p class="hero__lead">Довіреності, нерухомість, спадщина та договори — спокійно, конфіденційно і&nbsp;без черг. Записую на зручний для вас час і пояснюю кожен документ простою мовою.</p>
+          <div class="hero__actions">
+            <a class="btn btn--wine btn--lg hero__call" href="tel:+380670000000">
+              <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+              Зателефонувати
+            </a>
+            <div class="msgr" role="group" aria-label="Написати в месенджер">
+              <span class="msgr__label">або напишіть:</span>
+              <a class="btn btn--ghost btn--lg" href="https://t.me/example" target="_blank" rel="noopener">
+                <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>Telegram
+              </a>
+              <a class="btn btn--ghost btn--lg" href="viber://chat?number=%2B380670000000">
+                <svg class="ico" aria-hidden="true"><use href="#i-viber"/></svg>Viber
+              </a>
+            </div>
+          </div>
+          <p class="hero__phone">або наберіть <a href="tel:+380670000000">+38 (067) 000-00-00</a></p>
+
+          <ul class="facts" aria-label="Коротко про практику">
+            <li><b>15+</b><span>років нотаріальної практики</span></li>
+            <li><b>Виїзд</b><span>додому, в&nbsp;лікарню чи&nbsp;офіс</span></li>
+            <li><b>Субота</b><span>робочий день, <span class="nw">10:00–15:00</span></span></li>
+          </ul>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="arch">
+            <svg class="arch__doc" viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <path id="sealPath" d="M60 13a47 47 0 1 1-.01 0" />
+              </defs>
+              <g transform="translate(58 70) rotate(-5 100 130)">
+                <rect x="0" y="0" width="210" height="270" rx="6" fill="#FBF7F1"/>
+                <rect x="0" y="0" width="210" height="270" rx="6" fill="none" stroke="#E6D9C7"/>
+                <path d="M28 40h110M28 62h154M28 78h154M28 94h132M28 116h154M28 132h154M28 148h96" stroke="#D9C8B4" stroke-width="3" stroke-linecap="round"/>
+                <path d="M28 214c10-14 18-22 22-18 4 5-14 26-6 26 9 0 16-26 24-24 7 2-6 22 2 22s12-14 18-14 2 12 10 12 18-10 40-10" fill="none" stroke="#4E1F2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28 234h86" stroke="#CDB9A2" stroke-width="1.5"/>
+              </g>
+              <g transform="translate(200 246) rotate(-14)">
+                <g transform="translate(-60 -60)">
+                  <circle cx="60" cy="60" r="58" fill="#6B2D3C" fill-opacity=".04" stroke="#6B2D3C" stroke-opacity=".7" stroke-width="1.6"/>
+                  <circle cx="60" cy="60" r="38" fill="none" stroke="#6B2D3C" stroke-opacity=".6" stroke-width="1"/>
+                  <text font-family="Commissioner, sans-serif" font-size="8.4" letter-spacing="2.6" fill="#6B2D3C" fill-opacity=".75">
+                    <textPath href="#sealPath" startOffset="0">ПРИВАТНИЙ НОТАРІУС · М. КИЇВ · №0000 ·</textPath>
+                  </text>
+                  <text x="60" y="70" text-anchor="middle" font-family="Prata, serif" font-size="28" fill="#6B2D3C" fill-opacity=".8">ОК</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <!-- За замовчуванням — загальний графік; script.js підставляє «сьогодні» за київським часом -->
+          <div class="note note--top">
+            <span class="note__k" data-today-k>Графік</span>
+            <span class="note__v" data-today-v>Пн–Пт до 19:00 · Сб до 15:00</span>
+          </div>
+          <div class="note note--bottom">
+            <svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>
+            <span><b>Без черг</b>прийом за записом,<br>у призначений час</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true">
+      <div class="wrap ribbon__inner">
+        <span>Довіреності</span><i></i><span>Нерухомість</span><i></i><span>Спадщина</span><i></i><span>Шлюбні договори</span><i></i><span>Згода на виїзд дитини</span><i></i><span>Засвідчення копій</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="kicker">Послуги</p>
+            <h2 id="services-title">Нотаріальні послуги в&nbsp;Києві</h2>
+          </div>
+          <p class="section__lead">Основні нотаріальні дії для приватних осіб і&nbsp;бізнесу. Не знайшли свою ситуацію — зателефонуйте, підкажу, з&nbsp;чого почати.</p>
+        </div>
+
+        <ol class="svc">
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">01</span>
+            <span class="svc__body"><h3>Довіреності</h3><span class="svc__d">На продаж авто чи квартири, представництво в&nbsp;установах, отримання пенсії або документів.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">02</span>
+            <span class="svc__body"><h3>Купівля-продаж нерухомості в&nbsp;Києві</h3><span class="svc__d">Квартири, будинки, земельні ділянки. Перевіряю документи й обтяження ще до підписання.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">03</span>
+            <span class="svc__body"><h3>Договори дарування</h3><span class="svc__d">Дарування житла, землі чи авто — з поясненням, коли потрібно платити податок, а&nbsp;коли ні.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">04</span>
+            <span class="svc__body"><h3>Купівля-продаж авто</h3><span class="svc__d">Договір щодо транспортного засобу за одну зустріч — для продавця і&nbsp;покупця.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">05</span>
+            <span class="svc__body"><h3>Спадщина</h3><span class="svc__d">Відкриття спадкової справи, заява про прийняття спадщини, свідоцтво про право на спадщину.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">06</span>
+            <span class="svc__body"><h3>Заповіти</h3><span class="svc__d">Допоможу сформулювати вашу волю точно і&nbsp;без двозначностей. Зміна та скасування заповіту.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">07</span>
+            <span class="svc__body"><h3>Шлюбні договори та поділ майна</h3><span class="svc__d">Шлюбний договір, поділ спільного майна подружжя, договори про сплату аліментів.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">08</span>
+            <span class="svc__body"><h3>Згода на виїзд дитини за&nbsp;кордон</h3><span class="svc__d">Нотаріальна згода одного з&nbsp;батьків на поїздку дитини — зазвичай за <span class="nw">15–20 хвилин</span>.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">09</span>
+            <span class="svc__body"><h3>Засвідчення копій, підписів і&nbsp;перекладів</h3><span class="svc__d">Вірність копій документів, справжність підпису, підпис перекладача на перекладі.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+          <li data-reveal><a class="svc__row" href="tel:+380670000000">
+            <span class="svc__n" aria-hidden="true">10</span>
+            <span class="svc__body"><h3>Державна реєстрація</h3><span class="svc__d">Реєстрація права власності на нерухомість, реєстрація та зміни для ФОП і&nbsp;компаній.</span></span>
+            <span class="svc__go"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="vh">— зателефонувати</span></span>
+          </a></li>
+        </ol>
+
+        <div class="feature" data-reveal>
+          <span class="feature__n" aria-hidden="true">11</span>
+          <div class="feature__body">
+            <h3>Виїзд нотаріуса додому чи в&nbsp;лікарню</h3>
+            <p>Коли людині складно прийти самій, я&nbsp;приїду — додому, у&nbsp;лікарню чи в&nbsp;офіс у&nbsp;межах Києва. Час погоджуємо заздалегідь.</p>
+          </div>
+          <a class="btn btn--cream btn--lg" href="tel:+380670000000">
+            <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+            Домовитися про виїзд
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <figure class="portrait" data-reveal>
+          <!--
+            ЗАМІНИТИ НА РЕАЛЬНЕ ФОТО: img/notary.jpg (вертикальне, ~ 800×1000, webp/jpg до 150 КБ).
+            Просто видаліть <svg class="portrait__ph"> і розкоментуйте рядок нижче — стилі вже готові.
+            <img src="img/notary.jpg" alt="Приватний нотаріус Олена Коваленко у своєму кабінеті" width="800" height="1000" loading="lazy" decoding="async">
+          -->
+          <svg class="portrait__ph" viewBox="0 0 400 500" role="img" aria-label="Місце для фото нотаріуса Олени Коваленко" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#E9DCCB"/>
+                <stop offset="1" stop-color="#CDB7A0"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="500" fill="url(#pg)"/>
+            <g fill="none" stroke="#FBF7F1" stroke-opacity=".55">
+              <path d="M60 500V200a140 140 0 0 1 280 0v300"/>
+              <path d="M95 500V205a105 105 0 0 1 210 0v295"/>
+              <path d="M130 500V210a70 70 0 0 1 140 0v290"/>
+            </g>
+            <text x="200" y="238" text-anchor="middle" font-family="Prata, serif" font-size="64" fill="#6B2D3C">ОК</text>
+            <text x="200" y="282" text-anchor="middle" font-family="Commissioner, sans-serif" font-size="12" letter-spacing="3" fill="#6B2D3C" fill-opacity=".75">МІСЦЕ ДЛЯ ФОТО</text>
+          </svg>
+          <!-- PLACEHOLDER: «5 000+» — уточнити реальну кількість у клієнта або замінити на «Свідоцтво № 0000» -->
+          <figcaption class="portrait__cap">
+            <span class="portrait__num">5&thinsp;000+</span>
+            <span>нотаріальних дій за роки практики в&nbsp;Києві</span>
+          </figcaption>
+        </figure>
+
+        <div class="about__copy">
+          <p class="kicker">Про мене</p>
+          <h2 id="about-title">Про нотаріуса Олену Коваленко</h2>
+          <p class="about__motto">Не поспішаю. Пояснюю. Перевіряю&nbsp;двічі.</p>
+          <p>Мене звати Олена Коваленко. Понад п’ятнадцять років я працюю нотаріусом у&nbsp;Києві й щодня бачу: людина приходить не за печаткою, а&nbsp;за впевненістю, що все зроблено правильно.</p>
+          <p>Тому спершу я вислуховую, потім пояснюю, що саме ми підписуємо, які будуть наслідки та податки. Ваші документи й розмова залишаються між нами — нотаріальна таємниця для мене не формальність.</p>
+
+          <blockquote class="quote">
+            <p>«Добрий нотаріальний документ&nbsp;— той, про який ви більше ніколи не згадаєте з&nbsp;тривогою».</p>
+          </blockquote>
+
+          <div class="signature" aria-hidden="true">
+            <span class="signature__name">Олена Коваленко</span>
+            <svg viewBox="0 0 260 30" class="signature__flourish"><path d="M4 18c40-10 90-14 140-8 30 3 60 9 110-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+
+          <ul class="creds">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Приватний нотаріус Київського міського нотаріального округу</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Свідоцтво про право на зайняття нотаріальною діяльністю № 0000</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Перевірка в державних реєстрах — одразу під час візиту</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="values" data-reveal>
+          <li><span class="values__n">i.</span><h3>Конфіденційно</h3><p>Окремий кабінет і розмова без сторонніх.</p></li>
+          <li><span class="values__n">ii.</span><h3>Без черг</h3><p>Прийом за записом — у призначену годину.</p></li>
+          <li><span class="values__n">iii.</span><h3>Зрозуміло</h3><p>Юридичні терміни пояснюю людською мовою.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STEPS -->
+    <section class="section steps" id="steps" aria-labelledby="steps-title">
+      <div class="wrap">
+        <div class="section__head section__head--center">
+          <p class="kicker">Як усе відбувається</p>
+          <h2 id="steps-title">Чотири кроки до готового нотаріального документа</h2>
+        </div>
+        <ol class="steps__list">
+          <li data-reveal>
+            <span class="steps__num">1</span>
+            <h3>Дзвінок</h3>
+            <p>Коротко розкажіть, що потрібно. Підкажу, яку нотаріальну дію обрати, і назву вартість.</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__num">2</span>
+            <h3>Перелік документів</h3>
+            <p>Надішлю в Telegram чи Viber точний список — щоб не довелося приходити двічі.</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__num">3</span>
+            <h3>Візит у зручний час</h3>
+            <p>Приходите на призначену годину без черги. Або я приїду до вас.</p>
+          </li>
+          <li data-reveal>
+            <span class="steps__num">4</span>
+            <h3>Готовий документ</h3>
+            <p>Більшість документів ви отримуєте в день звернення, одразу після підписання.</p>
+          </li>
+        </ol>
+        <p class="steps__cta"><a class="btn btn--wine btn--lg" href="tel:+380670000000"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Почати з дзвінка</a></p>
+      </div>
+    </section>
+
+    <!-- PRICE + DOCUMENTS -->
+    <section class="section price" id="price" aria-labelledby="price-title">
+      <div class="wrap price__grid">
+        <div class="price__card" data-reveal>
+          <svg class="price__orn" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-opacity=".45"/><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="2 4"/><path d="M50 28c2 12 10 20 22 22-12 2-20 10-22 22-2-12-10-20-22-22 12-2 20-10 22-22z" fill="currentColor" fill-opacity=".85"/></svg>
+          <p class="price__ask">Скільки це коштує?</p>
+          <h2 id="price-title">Вартість нотаріальних послуг</h2>
+          <p>Ціна залежить від виду нотаріальної дії, суми договору та кількості сторін. Я назву точну суму по телефону — ще до візиту і&nbsp;без прихованих доплат.</p>
+          <a class="btn btn--cream btn--lg" href="tel:+380670000000">
+            <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+            Дізнатися вартість
+          </a>
+          <p class="price__small">Консультація телефоном — безкоштовна</p>
+        </div>
+
+        <div class="docs">
+          <h3 class="docs__title">Що взяти з собою</h3>
+          <p class="docs__lead">Паспорт (або ID-картку) та ІПН кожного учасника беріть завжди. Далі — залежно від справи:</p>
+          <dl class="docs__list">
+            <div><dt>Довіреність</dt><dd>дані людини, якій довіряєте; документи на майно, якщо йдеться про нього</dd></div>
+            <div><dt>Нерухомість</dt><dd>документ про право власності, техпаспорт, згода другого з подружжя (якщо потрібна)</dd></div>
+            <div><dt>Спадщина</dt><dd>свідоцтво про смерть, документи про родинні зв’язки, документи на майно</dd></div>
+            <div><dt>Авто</dt><dd>свідоцтво про реєстрацію транспортного засобу, паспорти та ІПН сторін</dd></div>
+            <div><dt>Виїзд дитини</dt><dd>свідоцтво про народження дитини, країна і дати поїздки</dd></div>
+          </dl>
+          <p class="docs__note">Точний перелік залежить від ситуації — уточнимо під час дзвінка.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__aside">
+          <p class="kicker">Питання</p>
+          <h2 id="faq-title">Часті запитання до нотаріуса</h2>
+          <p>Не знайшли відповіді? Зателефонуйте — відповім за кілька хвилин.</p>
+          <a class="link-call" href="tel:+380670000000">
+            <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+            +38 (067) 000-00-00
+          </a>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Скільки коштує довіреність у нотаріуса?</summary>
+            <p>Вартість залежить від виду довіреності: на авто, на нерухомість, на представництво в установах, разова чи загальна. Точну суму я назву по телефону — достатньо коротко описати, для чого вона потрібна.</p>
+          </details>
+          <details>
+            <summary>Чи можна викликати нотаріуса додому або в лікарню?</summary>
+            <p>Так. Я виїжджаю додому, у лікарню чи в офіс у межах Києва. Час виїзду погоджуємо заздалегідь телефоном, вартість залежить від нотаріальної дії та адреси.</p>
+          </details>
+          <details>
+            <summary>Які документи потрібні для оформлення спадщини?</summary>
+            <p>Зазвичай це паспорт та ІПН спадкоємця, свідоцтво про смерть, документи, що підтверджують родинні зв’язки, і документи на майно. Заяву про прийняття спадщини подають протягом шести місяців від дня відкриття спадщини.</p>
+          </details>
+          <details>
+            <summary>Чи працюєте ви в суботу?</summary>
+            <p>Так, у суботу я приймаю з 10:00 до 15:00. У неділю — за попередньою домовленістю.</p>
+          </details>
+          <details>
+            <summary>Чи потрібен попередній запис?</summary>
+            <p>Бажано. Запис означає, що ви не чекатимете в черзі, а документи будуть перевірені ще до візиту. Якщо справа термінова — телефонуйте, часто вдається прийняти того ж дня.</p>
+          </details>
+          <details>
+            <summary>Скільки часу триває оформлення?</summary>
+            <p>Довіреність або засвідчення копії — 15–30 хвилин. Договір купівлі-продажу нерухомості — близько години, якщо документи підготовлені заздалегідь.</p>
+          </details>
+          <details>
+            <summary>Як оформити згоду на виїзд дитини за кордон?</summary>
+            <p>Потрібні паспорт та ІПН того з батьків, хто дає згоду, свідоцтво про народження дитини, а також країна і дати поїздки. Оформлення займає близько 15–20 хвилин.</p>
+          </details>
+          <details>
+            <summary>Де знаходиться нотаріус?</summary>
+            <p>У центрі Києва: вул. Хрещатик, 1, офіс 1 — кілька хвилин пішки від станції метро «Хрещатик».</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap">
+        <div class="cta-band" data-reveal>
+          <p class="cta-band__k">Запис на прийом</p>
+          <p class="cta-band__title">Зателефонуйте — підкажу, з&nbsp;чого почати</p>
+          <a class="cta-band__phone" href="tel:+380670000000">+38 (067) 000-00-00</a>
+          <div class="cta-band__actions">
+            <a class="btn btn--wine btn--lg" href="tel:+380670000000">
+              <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Зателефонувати
+            </a>
+            <a class="btn btn--ghost btn--lg" href="https://t.me/example" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>Telegram
+            </a>
+            <a class="btn btn--ghost btn--lg" href="viber://chat?number=%2B380670000000">
+              <svg class="ico" aria-hidden="true"><use href="#i-viber"/></svg>Viber
+            </a>
+          </div>
+        </div>
+
+        <div class="contacts__grid">
+          <div class="contacts__info">
+            <p class="kicker">Контакти</p>
+            <h2 id="contacts-title">Нотаріус на Хрещатику: адреса і&nbsp;графік</h2>
+            <address class="contacts__list">
+              <div class="row">
+                <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
+                <div>
+                  <span class="row__k">Адреса</span>м. Київ, вул. Хрещатик, 1, офіс 1<br><span class="muted">центр Києва, 3 хвилини пішки від метро «Хрещатик»</span>
+                  <a class="btn btn--ghost btn--sm route" href="https://www.google.com/maps/dir/?api=1&amp;destination=%D0%A5%D1%80%D0%B5%D1%89%D0%B0%D1%82%D0%B8%D0%BA+1+%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg>Прокласти маршрут</a>
+                </div>
+              </div>
+              <div class="row">
+                <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+                <div><span class="row__k">Телефони</span><a class="num" href="tel:+380670000000">+38 (067) 000-00-00</a><br><a class="num" href="tel:+380440000000">+38 (044) 000-00-00</a></div>
+              </div>
+              <div class="row">
+                <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
+                <div><span class="row__k">Пошта і месенджери</span><a href="mailto:notary@example.com">notary@example.com</a><br><a href="https://t.me/example" target="_blank" rel="noopener">Telegram</a> · <a href="viber://chat?number=%2B380670000000">Viber</a></div>
+              </div>
+            </address>
+            <div class="hours">
+              <p class="row__k"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Графік роботи</p>
+              <dl>
+                <div><dt>Понеділок–п’ятниця</dt><dd>9:00–19:00</dd></div>
+                <div><dt>Субота</dt><dd>10:00–15:00</dd></div>
+                <div><dt>Неділя</dt><dd>за домовленістю</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <div class="map">
+              <!-- Декоративна «паперова» схема під картою: видно, поки iframe вантажиться або якщо він заблокований -->
+              <div class="map__fallback" aria-hidden="true">
+                <svg class="map__sketch" viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <g fill="none" stroke="#FBF8F3" stroke-linecap="round">
+                    <path d="M-20 120 620 40M-20 250l640-90M-20 380l640-80M80-20l60 500M250-20l40 500M430-20l30 500M560-20l10 500" stroke-width="10" stroke-opacity=".7"/>
+                    <path d="M-20 330C120 300 200 230 300 225s200 40 330-10" stroke-width="22" stroke-opacity=".95"/>
+                    <path d="M-20 330C120 300 200 230 300 225s200 40 330-10" stroke="#6B2D3C" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="2 7"/>
+                  </g>
+                  <path d="M470 20c40 60 60 120 150 160v-180z" fill="#C9D2C0" fill-opacity=".45"/>
+                  <text x="150" y="292" transform="rotate(-11 150 292)" font-family="Lora, serif" font-style="italic" font-size="15" fill="#6B2D3C" fill-opacity=".55">вулиця Хрещатик</text>
+                </svg>
+                <span class="map__pin"><svg class="ico"><use href="#i-pin"/></svg></span>
+                <span class="map__label">вул. Хрещатик, 1 · офіс 1</span>
+              </div>
+              <iframe title="Карта: нотаріус на вул. Хрещатик, 1, Київ" src="https://www.google.com/maps?q=%D0%A5%D1%80%D0%B5%D1%89%D0%B0%D1%82%D0%B8%D0%BA+1+%D0%9A%D0%B8%D1%97%D0%B2&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--light" aria-hidden="true">ОК</span>
+        <div>
+          <p class="footer__name">Олена Коваленко</p>
+          <p>Приватний нотаріус Київського міського нотаріального округу.<br>Свідоцтво № 0000.</p>
+        </div>
+      </div>
+      <nav class="footer__nav" aria-label="Навігація у футері">
+        <a href="#services">Послуги</a>
+        <a href="#about">Про мене</a>
+        <a href="#price">Вартість</a>
+        <a href="#faq">Питання</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <div class="footer__contact">
+        <a class="footer__phone" href="tel:+380670000000">+38 (067) 000-00-00</a>
+        <p>м. Київ, вул. Хрещатик, 1, офіс 1<br>Пн–Пт 9:00–19:00 · Сб 10:00–15:00</p>
+      </div>
+    </div>
+    <div class="wrap footer__legal">
+      <p>© <span data-year>2026</span> Нотаріус Олена Коваленко. Інформація на сайті не є публічною офертою.</p>
+      <a href="#top">Нагору ↑</a>
+    </div>
+  </footer>
+
+  <!-- Панель дзвінка (телефон і планшет). Без JS видима завжди; з JS з’являється, коли кнопки hero зникають з екрана -->
+  <div class="callbar" role="group" aria-label="Швидкий зв’язок">
+    <a class="callbar__call" href="tel:+380670000000">
+      <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+      Зателефонувати
+    </a>
+    <a class="callbar__msg" href="https://t.me/example" target="_blank" rel="noopener" aria-label="Написати в Telegram"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></a>
+    <a class="callbar__msg" href="viber://chat?number=%2B380670000000" aria-label="Написати у Viber"><svg class="ico" aria-hidden="true"><use href="#i-viber"/></svg></a>
+  </div>
+</body>
+</html>
